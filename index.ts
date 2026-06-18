@@ -1,0 +1,1 @@
+console.log('Starting TypeScript-E2E-Testing service...');\n

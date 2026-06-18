@@ -1,0 +1,1 @@
+# TypeScript-E2E-Testing\n\n## Overview\nEnterprise-grade e2e testing implementation in TypeScript.\n\n## Quick Start (1-Click Build)\n\n```bash\ngit clone https://github.com/skylerblue4444/TypeScript-E2E-Testing.git\ncd TypeScript-E2E-Testing\n# Build instructions depend on the language\n```\n
